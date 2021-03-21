@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 ##
 ## EPITECH PROJECT, 2020
-## 107transfer
+## 107
 ## File description:
-## 107transfer
+## 107
 ##
 
 import math
-import sys    
+import sys
 
 def func(num, den):
     nums = []
@@ -31,7 +31,7 @@ def func(num, den):
         i += 0.001
 
 def verification(a):
-    if a == '1' or a == '2' or a == '3' or a == '4' or a == '5' or a == '6' or a == '7' or a == '8' or a == '9' or a == '0' or a == '*': 
+    if a == '1' or a == '2' or a == '3' or a == '4' or a == '5' or a == '6' or a == '7' or a == '8' or a == '9' or a == '0' or a == '*':
         return 0
     else:
         return 1

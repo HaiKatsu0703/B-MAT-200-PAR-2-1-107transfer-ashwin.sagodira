@@ -2,7 +2,7 @@
 ## EPITECH PROJECT, 2020
 ## makefile
 ## File description:
-## task01
+## 107
 ##
 
 SRC	=	src/107.py
